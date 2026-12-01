@@ -10,7 +10,6 @@ What matters is not the order but **how many topics each step's batch mixes**:
 - A dense model, changes to MoE load balancing, and larger Adam momentum all fail to close the gap.
 - Mixing enough topics within each step removes it. In our setup, 8 topics per step is indistinguishable from random shuffling, and 16 topics in equal shares is slightly better.
 
-This is the companion experiment to the blog post 《关于预训练的一些想法》 ("Some thoughts on pretraining").
 
 ## 1. Single-topic batches make every topic worse
 
