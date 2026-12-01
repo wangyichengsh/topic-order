@@ -1,0 +1,11 @@
+torch>=2.5
+numpy
+pyarrow
+tokenizers
+matplotlib
+# data/embed.py and data/cluster.py only (topic labels):
+transformers
+faiss-cpu>=1.16
+datasets
+# optional
+wandb
